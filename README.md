@@ -61,7 +61,7 @@ A secure and user-friendly mobile wallet for the QFC blockchain, built with Reac
 
 ```bash
 # Clone the repository
-git clone https://github.com/lai3d/qfc-wallet-mobile.git
+git clone https://github.com/qfc-network/qfc-wallet-mobile.git
 cd qfc-wallet-mobile
 
 # Install dependencies
@@ -188,4 +188,4 @@ MIT License - see [LICENSE](LICENSE) for details.
 ## Support
 
 - Documentation: https://docs.qfc.network
-- Issues: https://github.com/lai3d/qfc-wallet-mobile/issues
+- Issues: https://github.com/qfc-network/qfc-wallet-mobile/issues
